@@ -42,7 +42,7 @@ def build_aneurisk_labelled_dataset(aneurisk_dir):
         # diameter, curvature, undulation, ellipticity) remain valid
         # regardless, since they do not depend on neck detection.
         ar = features.get("aspect_ratio")
-        is_plausible = (ar is None) or (0 < ar <= 5)
+        is_plausible = bool((ar is None) or (0 < ar <= 5))
 
         record = {
             "code": p["code"],

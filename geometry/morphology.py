@@ -172,7 +172,7 @@ class MorphologyExtractor:
         eigvals = np.sort(eigvals)[::-1]
         if eigvals[0] < 1e-10:
             return None
-        return 1.0 - (eigvals[-1] / eigvals[0])
+        return 1.0 - (eigvals[1] / eigvals[0])
 
     def nonsphericity_index(self):
         """1 - (18*pi)^(1/3) * V^(2/3) / A, computed on the sac point subset

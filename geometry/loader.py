@@ -225,6 +225,7 @@ def load_aneurisk_as_vessel_geometry(txt_path, case_id=None, n_circle_pts=12):
         case_id=case_id or txt_path,
         metadata={
             "n_centreline_pts": n_pts,
+            "centreline": centreline,
             "reconstructed_tube": True,
             "centreline_source": "FKS_smoothed",
             "radius_source": "MISR_raw_unsmoothed",
